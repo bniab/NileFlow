@@ -9,7 +9,7 @@ const pg=$('#pg'),sc=()=>pg.style.setProperty('--s',scrollY/Math.max(1,h.scrollH
 const M={ar:'قرأتُ نشرة حصيلة فتذكّرتك: كم يثق السودانيون بالأخبار؟ وأنت، من تصدّق؟',en:'I read the HASILA Newsletter and thought of you: how far do Sudanese people trust the news? Whom do you believe?'};
 const msg=()=>M[h.lang]+(location.hostname.endsWith('hasila-sd.com')?' '+location.href:''),share=()=>{$('#wa').href='https://wa.me/?text='+encodeURIComponent(msg())};share();
 $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('#cp').classList.add('ok');setTimeout(()=>$('#cp').classList.remove('ok'),1800)}catch{}};
-$('#lg').onclick=()=>{const en=h.lang==='ar';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';$('#lg').textContent=en?'العربية':'English';share();sc()};
+$('#lg').onclick=()=>{const en=h.lang==='ar';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';$('#lg').textContent=en?'العربية':'English';document.title=en?'HASILA Newsletter, Issue 06':'نشرة حصيلة، العدد 06';share();sc()};
 if(/[?&]lang=en\b/.test(location.search))$('#lg').click();
 }
 /* Anonymous visit counter: no names, no cookies, nothing stored on the device. */

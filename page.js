@@ -12,3 +12,22 @@ $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('#cp
 $('#lg').onclick=()=>{const en=h.lang==='ar';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';$('#lg').textContent=en?'العربية':'English';share();sc()};
 if(/[?&]lang=en\b/.test(location.search))$('#lg').click();
 }
+/* Anonymous visit counter: no names, no cookies, nothing stored on the device. */
+try{(()=>{
+if(!navigator.sendBeacon||location.hostname!=='hasila-sd.com')return;
+const H=document.documentElement,S=[...document.querySelectorAll('header,section,footer')].filter(x=>!x.parentElement.closest('header,section,footer')),k=S.map(()=>0);
+let t=0,p=0,b=0,w=0,c=0,n=0,last='',act=Date.now();
+const id=[...crypto.getRandomValues(new Uint8Array(10))].map(x=>(x%36).toString(36)).join('');
+const W=innerWidth,d=matchMedia('(pointer:coarse)').matches?(Math.min(W,innerHeight)<600?'m':'t'):'c';
+const x=/[?&]t=1\b/.test(location.search)?2:navigator.webdriver?1:0;
+let s='none';try{const r=document.referrer&&new URL(document.referrer).hostname;if(r)s=r.endsWith('hasila-sd.com')?'site':/whatsapp|wa\.me/.test(r)?'whatsapp':/facebook|fb\.|instagram/.test(r)?'facebook':/linkedin|lnkd/.test(r)?'linkedin':/^t\.co$|twitter|(^|\.)x\.com$/.test(r)?'x':/telegram|^t\.me$/.test(r)?'telegram':/mail|outlook|office|reach|safelinks/.test(r)?'mail':/google|bing|duckduckgo|yahoo|yandex/.test(r)?'search':'other'}catch{}
+let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch{}
+const go=e=>{if(n>14)return;const m=JSON.stringify({n:'06',e,i:id,l:H.lang==='en'?'en':'ar',d,s,z,x,t,p,b,w,c,k});if(e==='q'&&m===last)return;last=m;n++;navigator.sendBeacon('/newsletter/count.php',m)};
+const depth=()=>{p=Math.max(p,Math.min(100,Math.round((scrollY+innerHeight)/H.scrollHeight*100)))};
+for(const e of['scroll','pointerdown','keydown','touchstart'])addEventListener(e,()=>{act=Date.now()},{passive:true});
+addEventListener('scroll',depth,{passive:true});
+document.addEventListener('click',e=>{const q=y=>e.target.closest&&e.target.closest(y);if(q('.tabs'))b=1;if(q('#wa'))w=1;if(q('#cp'))c=1},{passive:true});
+let on=0;const start=()=>{if(on||document.visibilityState!=='visible')return;on=1;depth();go('v');
+setInterval(()=>{if(document.visibilityState!=='visible'||Date.now()-act>90000)return;t++;const y=innerHeight/2;const j=S.findIndex(g=>{const r=g.getBoundingClientRect();return r.top<=y&&r.bottom>y});if(j>=0)k[j]++;if(t===20||t===90||t===300)go('q')},1000)};
+start();document.addEventListener('visibilitychange',()=>{document.visibilityState==='visible'?start():on&&go('q')});addEventListener('pagehide',()=>{on&&go('q')});
+})()}catch{}

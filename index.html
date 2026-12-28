@@ -1,0 +1,169 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The story behind NileFlow | HASILA Letters No. 04</title><meta name="description" content="How one evening in Blue Nile, during the war, led HASILA to build NileFlow, a secure platform for qualitative field data in Sudan."><link rel="canonical" href="https://hasila-sd.com/newsletter/2026-11/"><link rel="alternate" hreflang="en" href="https://hasila-sd.com/newsletter/2026-11/"><link rel="alternate" hreflang="ar" href="https://hasila-sd.com/newsletter/2026-11/ar.html"><meta property="og:type" content="article"><meta property="og:title" content="The story behind NileFlow | HASILA Letters No. 04"><meta property="og:description" content="How one evening in Blue Nile, during the war, led HASILA to build NileFlow, a secure platform for qualitative field data in Sudan."><meta property="og:image" content="https://hasila-sd.com/newsletter/2026-11/og-en.jpg"><meta property="og:url" content="https://hasila-sd.com/newsletter/2026-11/"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/img/favicon.png"><meta name="theme-color" content="#062B31"><style>
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/IBMPlexSansArabic-Regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/IBMPlexSansArabic-Medium.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/IBMPlexSansArabic-SemiBold.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/IBMPlexSansArabic-Bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/assets/fonts/SpaceGrotesk-VF.woff2);font-weight:300 700;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(/assets/fonts/SpaceMono-Regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(/assets/fonts/SpaceMono-Bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:"Lora";src:url(fonts/Lora-VF.woff2);font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Lora";src:url(fonts/Lora-Italic-VF.woff2);font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Amiri";src:url(fonts/Amiri-Regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:"Amiri";src:url(fonts/Amiri-Bold.woff2);font-weight:700;font-display:swap}
+
+:root{
+ --night:#062B31; --deep:#04525E; --teal:#006F80; --teal-soft:#E1EFF1; --tint:#EFF7F8;
+ --orange:#F69523; --orange-600:#E07E12; --orange-soft:#FDEBCF; --sand:#F7F2EA;
+ --ink:#12211F; --ink2:#24403D; --muted:#5A716E; --line:#E2ECEA; --paper:#FBFCFC; --white:#fff;
+ --serif:"Lora",Georgia,"Times New Roman",serif;
+ --sans:"Space Grotesk","IBM Plex Sans Arabic",system-ui,sans-serif;
+ --mono:"Space Mono",ui-monospace,monospace;
+ --body:var(--serif); --display:var(--serif); --quote:var(--serif);
+}
+html[lang="ar"]{ --body:"IBM Plex Sans Arabic",Tahoma,sans-serif; --display:"IBM Plex Sans Arabic",Tahoma,sans-serif; --quote:"Amiri","IBM Plex Sans Arabic",serif; --sans:"IBM Plex Sans Arabic",Tahoma,sans-serif; }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.75}
+html[lang="ar"] body{font-size:18.5px;line-height:1.95}
+a{color:var(--teal)}
+img{max-width:100%;height:auto;display:block}
+
+/* ---------- top bar ---------- */
+.bar{position:absolute;inset-inline:0;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,4vw,40px);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+html[lang="ar"] .bar{font-family:var(--sans);letter-spacing:0;font-size:14px}
+.bar a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:14px}
+.bar a:hover{background:rgba(255,255,255,.1)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(120% 90% at 85% 0%,#0B6B78 0%,var(--deep) 32%,var(--night) 78%);padding:104px clamp(16px,5vw,48px) 0}
+.hero .stars{position:absolute;inset:0;pointer-events:none;opacity:.55}
+.hero-in{position:relative;max-width:980px;margin:0 auto;text-align:center}
+.hero .logo{margin:0 auto 34px;width:var(--logo-w)}
+.kicker{display:inline-block;font-family:var(--mono);font-size:12.5px;letter-spacing:.18em;color:var(--orange);text-transform:uppercase;margin-bottom:18px}
+html[lang="ar"] .kicker{font-family:var(--sans);letter-spacing:0;font-size:15px;font-weight:600}
+.hero h1{font-family:var(--display);font-weight:600;font-size:clamp(42px,8vw,86px);line-height:1.04;margin:0 auto 18px;max-width:14ch;letter-spacing:-.015em}
+html[lang="ar"] .hero h1{font-weight:700;line-height:1.25;letter-spacing:0;max-width:none}
+.hero h1 em{font-style:italic;color:var(--orange);font-family:"Lora",Georgia,serif;font-weight:600}
+.hero .sub{font-size:clamp(19px,2.4vw,24px);line-height:1.5;color:rgba(255,255,255,.86);max-width:30ch;margin:0 auto 26px;font-style:italic}
+html[lang="ar"] .hero .sub{font-style:normal;max-width:34ch}
+.byline{font-family:var(--sans);font-size:15px;color:rgba(255,255,255,.7);margin-bottom:6px}
+.byline b{color:#fff;font-weight:600}
+.river{position:relative;height:clamp(150px,22vw,240px);margin-top:28px}
+.river svg{position:absolute;inset:0;width:100%;height:100%}
+.place{position:absolute;bottom:22px;inset-inline-start:0;inset-inline-end:0;text-align:center;font-family:var(--mono);font-size:11.5px;letter-spacing:.22em;color:rgba(255,255,255,.55)}
+html[lang="ar"] .place{font-family:var(--sans);letter-spacing:.02em;font-size:13.5px}
+
+/* ---------- article ---------- */
+main{max-width:760px;margin:0 auto;padding:0 clamp(16px,5vw,32px)}
+.intro{margin:64px 0 24px;font-size:clamp(21px,2.6vw,25px);line-height:1.6;color:var(--ink2)}
+html[lang="ar"] .intro{font-size:clamp(20px,2.5vw,23px);line-height:1.85}
+.intro p{margin:0 0 18px}
+.intro p:first-child::first-letter{font-family:"Lora",Georgia,serif;float:inline-start;font-size:4.1em;line-height:.86;font-weight:600;color:var(--teal);margin-inline-end:12px;margin-top:6px}
+html[lang="ar"] .intro p:first-child::first-letter{all:unset}
+
+.chapter{position:relative;padding-inline-start:68px;padding-top:56px;display:flow-root}
+.chapter::before{content:"";position:absolute;inset-inline-start:21px;top:0;bottom:0;width:2px;background:linear-gradient(var(--teal-soft),var(--teal-soft))}
+.chapter:first-of-type::before{top:56px}
+.marker{position:absolute;inset-inline-start:0;top:52px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:2px solid var(--teal);color:var(--teal);display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:700}
+.chapter h2{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.6vw,38px);line-height:1.18;margin:0 0 18px;color:var(--deep);letter-spacing:-.01em}
+html[lang="ar"] .chapter h2{font-weight:700;letter-spacing:0;line-height:1.4}
+.chapter p{margin:0 0 20px}
+.lead{font-style:italic;color:var(--muted)}
+html[lang="ar"] .lead{font-style:normal}
+
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:6px 0 26px}
+.stat{background:var(--night);color:#fff;border-radius:16px;padding:20px 20px 18px;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;inset-inline-end:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(246,149,35,.22),transparent 70%)}
+.stat .num{font-family:var(--mono);font-weight:700;font-size:clamp(28px,4vw,36px);color:var(--orange);line-height:1.1;margin-bottom:8px;white-space:nowrap}
+.stat .cap{font-family:var(--sans);font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.84)}
+html[lang="ar"] .stat .cap{font-size:16px;line-height:1.7}
+
+.pull{margin:30px 0 30px;padding:40px clamp(22px,4vw,44px) 34px;background:var(--deep);color:#fff;border-radius:20px;position:relative}
+.pull .q{position:absolute;top:-26px;inset-inline-start:28px;font-family:"Lora",Georgia,serif;font-size:96px;line-height:1;color:var(--orange)}
+.pull blockquote{margin:0;font-family:var(--quote);font-style:italic;font-size:clamp(25px,3.4vw,33px);line-height:1.38}
+html[lang="ar"] .pull blockquote{font-style:normal;font-size:clamp(27px,3.6vw,36px);line-height:1.75}
+.pull cite{display:block;margin-top:16px;font-style:normal;font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--orange);text-transform:uppercase}
+html[lang="ar"] .pull cite{font-family:var(--sans);letter-spacing:0;font-size:15px}
+.punch{font-family:var(--display);font-weight:600;font-size:clamp(24px,3vw,30px);color:var(--teal);margin:8px 0 0!important;display:flex;align-items:center;gap:14px}
+.punch::before{content:"";width:34px;height:3px;background:var(--orange);border-radius:3px;flex:none}
+
+.vign{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+.vg{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;box-shadow:0 14px 34px -28px rgba(4,82,94,.55);position:relative}
+.vg::before{content:"";position:absolute;inset-inline-start:22px;top:0;width:36px;height:3px;background:var(--teal);border-radius:0 0 3px 3px}
+.vg:nth-child(2)::before,.vg:nth-child(3)::before{background:var(--orange)}
+.vg .who{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-600);margin:6px 0 10px}
+html[lang="ar"] .vg .who{font-family:var(--sans);letter-spacing:0;font-size:16px;font-weight:700;color:var(--teal)}
+.vg p{margin:0!important;font-size:17px;line-height:1.65;color:var(--ink2)}
+html[lang="ar"] .vg p{font-size:17px;line-height:1.9}
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:6px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;box-shadow:0 14px 34px -28px rgba(4,82,94,.55)}
+.feat .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--tint);color:var(--teal);margin-bottom:14px}
+.feat:nth-child(3n+2) .ic{background:var(--orange-soft);color:var(--orange-600)}
+.feat h3{font-family:var(--sans);font-size:18.5px;line-height:1.35;margin:0 0 8px;color:var(--ink);font-weight:700}
+.feat p{font-family:var(--sans);font-size:15.5px;line-height:1.6;color:var(--muted);margin:0}
+html[lang="ar"] .feat p{font-size:16px;line-height:1.8}
+
+.flow{margin:8px 0 10px;background:var(--sand);border-radius:20px;padding:26px 18px 22px}
+.flow .lbl{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-600);text-align:center;margin-bottom:16px}
+html[lang="ar"] .flow .lbl{font-family:var(--sans);letter-spacing:0;font-size:14px;font-weight:600}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.flow ol::before{content:"";position:absolute;top:21px;inset-inline:12%;height:3px;background:linear-gradient(90deg,var(--teal),var(--orange));border-radius:3px}
+html[dir="rtl"] .flow ol::before{background:linear-gradient(270deg,var(--teal),var(--orange))}
+.flow li{position:relative;text-align:center;padding:0 6px}
+.flow .dot{width:44px;height:44px;margin:0 auto 10px;border-radius:50%;background:#fff;border:3px solid var(--teal);display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:13px;color:var(--teal)}
+.flow li:last-child .dot{border-color:var(--orange);color:var(--orange-600)}
+.flow b{display:block;font-family:var(--sans);font-size:16px;color:var(--ink)}
+.flow span{display:block;font-family:var(--sans);font-size:13.5px;color:var(--muted);line-height:1.4}
+
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:4px}
+.person{border-top:3px solid var(--teal);padding-top:14px}
+.person:nth-child(2){border-color:var(--orange)}
+.person .av{width:52px;height:52px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:15px;margin-bottom:10px}
+html[lang="ar"] .person .av{font-family:var(--sans);font-size:15px}
+.person:nth-child(2) .av{background:var(--orange)}
+.person b{display:block;font-family:var(--sans);font-size:17px;line-height:1.35;color:var(--ink)}
+.person span{display:block;font-family:var(--sans);font-size:14.5px;line-height:1.55;color:var(--muted);margin-top:4px}
+
+.sign{margin:54px 0 0;padding-inline-start:68px}
+.sign .pre{color:var(--muted);margin:0 0 4px}
+.sign .name{font-family:"Lora",Georgia,serif;font-style:italic;font-weight:600;font-size:34px;color:var(--deep);line-height:1.2}
+html[lang="ar"] .sign .name{font-family:"Amiri",serif;font-style:normal;font-weight:700;font-size:38px}
+.sign .title{font-family:var(--sans);font-size:15px;color:var(--muted)}
+
+.cta{margin:70px auto 0;max-width:1060px;background:var(--night);color:#fff;border-radius:28px;padding:56px clamp(22px,5vw,64px);text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;background:radial-gradient(60% 50% at 50% 100%,rgba(246,149,35,.28),transparent 70%)}
+.cta>*{position:relative}
+.cta .k{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--orange);margin-bottom:12px}
+html[lang="ar"] .cta .k{font-family:var(--sans);letter-spacing:0;font-size:15px;font-weight:600}
+.cta h2{font-family:var(--display);font-size:clamp(28px,4vw,42px);line-height:1.2;margin:0 auto 14px;max-width:20ch;font-weight:600}
+html[lang="ar"] .cta h2{font-weight:700;line-height:1.45}
+.cta p{color:rgba(255,255,255,.8);max-width:46ch;margin:0 auto 26px;font-size:18px}
+.btn{display:inline-block;background:var(--orange);color:#1b1206;text-decoration:none;font-family:var(--sans);font-weight:700;font-size:17px;padding:15px 30px;border-radius:999px;transition:transform .2s,background .2s}
+.btn:hover{background:#ffa53a;transform:translateY(-2px)}
+.cta .alt{margin-top:18px;font-family:var(--sans);font-size:15px;color:rgba(255,255,255,.7)}
+.cta .alt a{color:#fff}
+
+footer{max-width:1060px;margin:0 auto;padding:40px clamp(16px,5vw,32px) 56px;text-align:center;font-family:var(--sans);font-size:14.5px;color:var(--muted);line-height:1.8}
+footer img{width:150px;margin:0 auto 14px}
+footer b{color:var(--ink)}
+footer a{color:var(--teal);text-decoration:none}
+footer .note{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:#8aa3a0;margin-top:10px}
+html[lang="ar"] footer .note{font-family:var(--sans);letter-spacing:0;font-size:13px}
+
+@media (max-width:640px){
+ body{font-size:18px}
+ .chapter{padding-inline-start:0;padding-top:46px}
+ .chapter::before{display:none}
+ .marker{position:static;margin-bottom:12px;width:40px;height:40px}
+ .stats,.features,.vign{grid-template-columns:1fr}
+ .people{grid-template-columns:1fr}
+ .flow ol{grid-template-columns:repeat(2,1fr);row-gap:18px}
+ .flow ol::before{display:none}
+ .sign{padding-inline-start:0}
+ .cta{border-radius:0;margin-top:56px}
+}
+@media (prefers-reduced-motion:no-preference){
+ .river .flowline{stroke-dasharray:14 10;animation:flow 6s linear infinite}
+ @keyframes flow{to{stroke-dashoffset:-240}}
+}
+</style></head><body><header class="hero"><svg class="stars" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="466.3" cy="78.4" r="1.22" fill="#fff" opacity="0.30"/><circle cx="771.7" cy="190.2" r="0.56" fill="#fff" opacity="0.58"/><circle cx="54.0" cy="225.5" r="0.58" fill="#fff" opacity="0.31"/><circle cx="611.3" cy="430.0" r="0.64" fill="#fff" opacity="0.40"/><circle cx="903.5" cy="492.8" r="1.13" fill="#fff" opacity="0.51"/><circle cx="1405.8" cy="24.2" r="1.44" fill="#fff" opacity="0.44"/><circle cx="207.7" cy="61.3" r="0.84" fill="#fff" opacity="0.78"/><circle cx="260.2" cy="302.4" r="1.20" fill="#fff" opacity="0.49"/><circle cx="788.8" cy="32.7" r="0.57" fill="#fff" opacity="0.38"/><circle cx="979.8" cy="222.3" r="0.85" fill="#fff" opacity="0.63"/><circle cx="652.6" cy="155.9" r="1.37" fill="#fff" opacity="0.70"/><circle cx="351.5" cy="298.7" r="1.08" fill="#fff" opacity="0.82"/><circle cx="1050.4" cy="149.7" r="1.58" fill="#fff" opacity="0.33"/><circle cx="602.1" cy="393.7" r="0.67" fill="#fff" opacity="0.57"/><circle cx="56.5" cy="347.5" r="1.34" fill="#fff" opacity="0.62"/><circle cx="1260.7" cy="163.1" r="1.26" fill="#fff" opacity="0.64"/><circle cx="835.0" cy="237.2" r="1.42" fill="#fff" opacity="0.86"/><circle cx="682.7" cy="345.4" r="0.57" fill="#fff" opacity="0.71"/><circle cx="931.9" cy="516.4" r="1.40" fill="#fff" opacity="0.43"/><circle cx="555.5" cy="347.7" r="0.52" fill="#fff" opacity="0.55"/><circle cx="242.0" cy="60.9" r="0.56" fill="#fff" opacity="0.75"/><circle cx="186.2" cy="128.8" r="0.93" fill="#fff" opacity="0.82"/><circle cx="116.0" cy="233.6" r="1.10" fill="#fff" opacity="0.82"/><circle cx="1179.8" cy="449.3" r="0.81" fill="#fff" opacity="0.52"/><circle cx="516.6" cy="459.8" r="1.55" fill="#fff" opacity="0.35"/><circle cx="253.8" cy="120.6" r="0.76" fill="#fff" opacity="0.57"/><circle cx="848.3" cy="136.6" r="0.50" fill="#fff" opacity="0.52"/><circle cx="531.7" cy="294.5" r="1.55" fill="#fff" opacity="0.70"/><circle cx="742.3" cy="321.1" r="1.24" fill="#fff" opacity="0.29"/><circle cx="1295.3" cy="405.6" r="1.46" fill="#fff" opacity="0.77"/><circle cx="565.0" cy="207.5" r="0.61" fill="#fff" opacity="0.66"/><circle cx="89.6" cy="35.0" r="0.73" fill="#fff" opacity="0.36"/><circle cx="489.7" cy="27.3" r="0.50" fill="#fff" opacity="0.35"/><circle cx="146.1" cy="189.1" r="0.53" fill="#fff" opacity="0.82"/><circle cx="884.3" cy="77.2" r="0.78" fill="#fff" opacity="0.48"/><circle cx="524.4" cy="63.9" r="1.43" fill="#fff" opacity="0.90"/><circle cx="671.0" cy="251.6" r="0.59" fill="#fff" opacity="0.32"/><circle cx="493.4" cy="137.7" r="1.41" fill="#fff" opacity="0.35"/><circle cx="33.3" cy="494.5" r="1.08" fill="#fff" opacity="0.35"/><circle cx="782.2" cy="14.1" r="1.08" fill="#fff" opacity="0.89"/><circle cx="1243.2" cy="362.0" r="0.79" fill="#fff" opacity="0.49"/><circle cx="240.5" cy="401.4" r="1.09" fill="#fff" opacity="0.76"/><circle cx="474.7" cy="116.0" r="1.39" fill="#fff" opacity="0.89"/><circle cx="1227.8" cy="419.2" r="1.40" fill="#fff" opacity="0.73"/><circle cx="326.5" cy="269.2" r="0.89" fill="#fff" opacity="0.27"/><circle cx="40.2" cy="145.3" r="0.79" fill="#fff" opacity="0.70"/><circle cx="1377.4" cy="232.6" r="1.53" fill="#fff" opacity="0.89"/><circle cx="1375.2" cy="189.6" r="0.74" fill="#fff" opacity="0.40"/><circle cx="283.3" cy="106.3" r="1.19" fill="#fff" opacity="0.84"/><circle cx="1210.2" cy="249.3" r="1.22" fill="#fff" opacity="0.77"/><circle cx="122.1" cy="343.5" r="1.50" fill="#fff" opacity="0.76"/><circle cx="1080.2" cy="248.6" r="0.70" fill="#fff" opacity="0.76"/><circle cx="478.8" cy="416.4" r="1.57" fill="#fff" opacity="0.51"/><circle cx="578.0" cy="492.3" r="1.30" fill="#fff" opacity="0.36"/><circle cx="182.9" cy="78.6" r="1.50" fill="#fff" opacity="0.77"/><circle cx="210.5" cy="429.8" r="1.58" fill="#fff" opacity="0.68"/><circle cx="504.6" cy="285.3" r="0.64" fill="#fff" opacity="0.26"/><circle cx="1398.1" cy="337.8" r="1.08" fill="#fff" opacity="0.86"/><circle cx="624.7" cy="453.3" r="1.41" fill="#fff" opacity="0.39"/><circle cx="362.6" cy="152.3" r="0.76" fill="#fff" opacity="0.63"/><circle cx="373.5" cy="217.9" r="0.64" fill="#fff" opacity="0.84"/><circle cx="509.4" cy="238.2" r="1.14" fill="#fff" opacity="0.84"/><circle cx="605.7" cy="477.2" r="1.05" fill="#fff" opacity="0.60"/><circle cx="753.8" cy="9.7" r="0.98" fill="#fff" opacity="0.37"/><circle cx="5.7" cy="415.6" r="0.69" fill="#fff" opacity="0.56"/><circle cx="1044.3" cy="289.4" r="0.86" fill="#fff" opacity="0.59"/><circle cx="799.8" cy="407.8" r="0.62" fill="#fff" opacity="0.61"/><circle cx="357.8" cy="144.0" r="1.35" fill="#fff" opacity="0.58"/><circle cx="808.9" cy="395.2" r="1.50" fill="#fff" opacity="0.54"/><circle cx="882.0" cy="262.9" r="1.06" fill="#fff" opacity="0.70"/><circle cx="651.4" cy="277.3" r="1.03" fill="#fff" opacity="0.86"/><circle cx="1006.9" cy="455.8" r="1.54" fill="#fff" opacity="0.42"/><circle cx="805.7" cy="490.5" r="1.42" fill="#fff" opacity="0.34"/><circle cx="175.1" cy="229.9" r="0.58" fill="#fff" opacity="0.41"/><circle cx="105.3" cy="348.1" r="1.36" fill="#fff" opacity="0.83"/><circle cx="222.4" cy="372.4" r="1.23" fill="#fff" opacity="0.34"/><circle cx="1271.3" cy="503.1" r="0.74" fill="#fff" opacity="0.87"/><circle cx="573.5" cy="253.4" r="1.59" fill="#fff" opacity="0.79"/><circle cx="232.5" cy="224.4" r="1.07" fill="#fff" opacity="0.47"/><circle cx="281.9" cy="165.6" r="1.29" fill="#fff" opacity="0.26"/><circle cx="797.8" cy="229.0" r="0.52" fill="#fff" opacity="0.47"/><circle cx="898.5" cy="266.4" r="0.57" fill="#fff" opacity="0.89"/><circle cx="1135.2" cy="505.3" r="0.62" fill="#fff" opacity="0.42"/><circle cx="57.0" cy="405.1" r="0.80" fill="#fff" opacity="0.33"/><circle cx="608.0" cy="473.9" r="1.40" fill="#fff" opacity="0.42"/><circle cx="215.1" cy="478.0" r="1.13" fill="#fff" opacity="0.71"/><circle cx="128.8" cy="29.9" r="1.26" fill="#fff" opacity="0.53"/><circle cx="104.3" cy="487.9" r="1.20" fill="#fff" opacity="0.77"/><circle cx="120.6" cy="445.2" r="0.57" fill="#fff" opacity="0.81"/><circle cx="653.4" cy="176.4" r="1.11" fill="#fff" opacity="0.85"/></svg><div class="bar"><span>hasila-sd.com</span><a href="ar.html" hreflang="ar">العربية</a></div><div class="hero-in"><img class="logo" src="/assets/img/logo-en-text-white.png" alt="HASILA for Research & Digital Solutions" style="--logo-w:210px" width="210"><div class="kicker">HASILA LETTERS &nbsp;·&nbsp; No. 04 &nbsp;·&nbsp; November 2026</div><h1>The story behind <em>NileFlow</em></h1><p class="sub">How one evening in Blue Nile changed the way we handle field data.</p><div class="byline">By <b>Mustafa Abas</b> &nbsp;·&nbsp; 6 min read</div></div><div class="river"><svg viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><g><path d="M-20,40 C220,30 300,150 520,140 C760,128 820,40 1040,60 C1240,78 1300,170 1460,190" fill="none" stroke="#0E7C8C" stroke-width="34" opacity=".35" stroke-linecap="round"/><path d="M-20,40 C220,30 300,150 520,140 C760,128 820,40 1040,60 C1240,78 1300,170 1460,190" fill="none" stroke="#2A9BAA" stroke-width="10" opacity=".55" stroke-linecap="round"/><path class="flowline" d="M-20,40 C220,30 300,150 520,140 C760,128 820,40 1040,60 C1240,78 1300,170 1460,190" fill="none" stroke="#F69523" stroke-width="3" stroke-linecap="round"/><circle cx="520" cy="140" r="9" fill="#F69523"/><circle cx="520" cy="140" r="20" fill="none" stroke="#F69523" stroke-width="2" opacity=".6"/></g></svg><div class="place">BLUE NILE &nbsp;·&nbsp; SUDAN &nbsp;·&nbsp; AUTUMN 2024</div></div></header><main><article><div class="intro"><p>The war in Sudan changed more than where we can work. It changed the tools we need, and how we respond when things go wrong.</p><p>This is the story of one difficult evaluation in Blue Nile, and how it led us to build NileFlow, the platform behind all of HASILA's qualitative fieldwork today.</p></div><section class="chapter"><div class="marker">01</div><h2>Wad Al-Mahi, autumn 2024</h2><p>In autumn 2024, at the height of the conflict, we were conducting the end-line evaluation of a large education programme for an international NGO in Wad Al-Mahi locality, Blue Nile. We interviewed students, parents, teachers and parent-teacher associations. Protecting their data was not optional.</p><p>That evaluation has stayed with me longer than most. The programme had built good schools, active parent-teacher associations and real links between local actors. Girls and boys spoke about their learning with confidence. The signs of success and sustainability were everywhere.</p><p>This week I watched footage of one of those schools, now occupied, as the fighting has reached Wad Al-Mahi. It was hard to watch.</p></section><section class="chapter"><div class="marker">02</div><h2>Fieldwork without a network</h2><p class="lead">The logistics were difficult in every direction.</p><div class="stats"><div class="stat"><div class="num">3/3</div><div class="cap">mobile networks down. No phone or internet signal in the project villages.</div></div><div class="stat"><div class="num">1</div><div class="cap">road to Port Sudan, cut by fighting. The rains slowed every other route.</div></div><div class="stat"><div class="num">08:30&ndash;17:00</div><div class="cap">the only hours we could move in Ed Damazin. Checkpoints could take hours.</div></div><div class="stat"><div class="num">1</div><div class="cap">caf&eacute; with Starlink. Satellite internet was still rare in Blue Nile.</div></div></div><p>Our plan depended on routine. Each morning the team met, travelled to the villages and ran the surveys, interviews and focus groups, then drove back to Ed Damazin before the curfew. Each evening they went to the one place with Starlink, a crowded local caf&eacute;, to upload the day's data. We reviewed everything overnight and sent guidance back the next morning, sometimes asking for interviews to be redone.</p><p>Our field supervisors kept training and daily data checks going against the odds, and my colleague Ahmed Siddig held the technical and administrative side together.</p></section><section class="chapter"><div class="marker">03</div><h2>The last day</h2><figure class="pull"><span class="q" aria-hidden="true">&ldquo;</span><blockquote>I had a plan for almost everything, except one: losing the data.</blockquote><cite>&mdash; Mustafa Abas</cite></figure><p>On the final day, with the curfew close, the team could not all reach the caf&eacute; in time. To save the day's work, everyone shared their recordings and files with one colleague who lived near the caf&eacute;, so she could upload them that evening. Then her phone failed. A large share of the final day's qualitative data sat on that one device.</p><p>That evening everyone felt it. We were looking at explaining the gap to our partner, extra field days, new movement permits, and the cost and risk that come with them.</p><p>Then a thought took hold of me: why not turn everything we were doing by hand, in the field and after it, into one system built for exactly these conditions?</p><p class="punch">That evening, NileFlow began.</p></section><section class="chapter"><div class="marker">04</div><h2>What changed</h2><p>I will not walk you through NileFlow screen by screen. What matters is what it changed for the people who rely on it.</p><div class="vign"><div class="vg"><div class="who">Our researchers</div><p>No longer end the day hunting for a signal or a caf&eacute;. The work they do in a village is safe before they leave it, whatever happens to the phone in their pocket or the network around them.</p></div><div class="vg"><div class="who">Our supervisors</div><p>No longer wait for nightfall to learn what happened in the field. They follow the day as it unfolds and can guide the team while there is still time to act.</p></div><div class="vg"><div class="who">Our analysts</div><p>No longer begin a project by sorting folders. They begin with the data, and with the context they need to trust it.</p></div><div class="vg"><div class="who">The people we interview</div><p>Trust us with their words in very hard places. Their protection is now part of the design, not a matter of luck.</p></div></div></section><section class="chapter"><div class="marker">05</div><h2>Why &ldquo;NileFlow&rdquo;</h2><p>We named it after the Blue Nile, which flows from its source to its end and brings life to everything along its course, as part of one of the longest rivers in the world. We want research data to move the same way: safely and without interruption, from the field to the people who analyse it.</p></section><section class="chapter"><div class="marker">06</div><h2>The people behind it</h2><p>NileFlow exists because of people.</p><div class="people"><div class="person"><div class="av">MA</div><b>Mohamed Alabbas</b><span>Managed the administrative, financial and legal side of its development.</span></div><div class="person"><div class="av">ME</div><b>Mohamed Elfatih</b><span>HASILA's Chief Technology Officer. Not only a skilled developer: he turned hard-won field practice into a system proven in the field.</span></div><div class="person"><div class="av">BN</div><b>Our Blue Nile team</b><span>Showed us what research under pressure really demands.</span></div></div></section><div class="sign"><p class="pre">With warm regards,</p><div class="name">Mustafa Abas</div><div class="title">Chief Visionary &amp; Strategy Officer, HASILA</div></div></article></main><section class="cta"><div class="k">PLANNING FIELDWORK IN SUDAN?</div><h2>See how NileFlow would protect your data</h2><p>If you are planning qualitative fieldwork in Sudan, we would be glad to show you NileFlow in a short demo.</p><a class="btn" href="mailto:bd@hasila-sd.com?subject=NileFlow%20demo%20request">Request a demo</a><div class="alt">Or write to me directly: <a href="mailto:mustafa.abas@hasila-sd.com">mustafa.abas@hasila-sd.com</a></div></section><footer><img src="/assets/img/logo-en-text.png" alt="HASILA for Research & Digital Solutions"><div><b>HASILA for Research &amp; Digital Solutions</b></div><div>Burj Al-Ahlam, 7th Floor, Khartoum 2, Sudan</div><div><a href="https://hasila-sd.com">hasila-sd.com</a> &nbsp;·&nbsp; <span dir="ltr">+249 991 994 907</span> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/hasilasd/">LinkedIn</a></div><div class="note">17 states &nbsp;·&nbsp; 340+ field researchers &nbsp;·&nbsp; UN, INGO and private-sector clients</div></footer></body></html>
